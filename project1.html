@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UAV Fault Detection | Neethu K</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    
+<!-- PROJECT HEADER -->
+
+<section class="project-detail-section">
+
+    <div class="container">
+
+        <a href="index.html" class="back-link">
+            ← Back to Portfolio
+        </a>
+
+        <div class="project-detail-heading">
+
+            <p class="project-label">FEATURED PROJECT</p>
+
+            <h1>
+                Agentic Knowledge-Driven Fault Detection
+                and Autonomous Safety Governance Framework
+            </h1>
+
+            <p class="project-subtitle">
+                An intelligent multi-agent framework for
+                fault detection and autonomous safety
+                management in simulated UAV missions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TECHNOLOGY HIGHLIGHTS -->
+
+<section class="project-tech-highlight">
+
+    <div class="container">
+
+        <div class="tech-highlight-card">
+
+            <p>BUILT WITH</p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Extra-Trees</span>
+                <span>LangGraph</span>
+                <span>ROS 2</span>
+                <span>PX4</span>
+                <span>Gazebo</span>
+                <span>CBF-QP</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROBLEM STATEMENT -->
+
+<section class="project-info-section">
+
+    <div class="container">
+
+        <div class="project-info-card">
+
+            <h2>Problem Statement</h2>
+
+            <p>
+                Unmanned Aerial Vehicles (UAVs) rely on multiple
+                sensors for navigation and mission execution.
+                Sensor failures, communication issues and unsafe
+                flight conditions can affect mission reliability
+                and safety.
+            </p>
+
+            <p>
+                This project aims to develop an intelligent
+                framework that can identify sensor faults,
+                coordinate decisions across multiple UAV agents
+                and enforce safety constraints during simulated
+                drone missions.
+            </p>
+
+        </div>
+
+        <div class="project-info-card">
+
+            <h2>Project Objectives</h2>
+
+            <ul>
+                <li>Detect UAV sensor faults using machine learning.</li>
+                <li>Monitor UAV health and mission conditions.</li>
+                <li>Coordinate decisions among multiple UAV agents.</li>
+                <li>Redistribute waypoints when required.</li>
+                <li>Enforce safety constraints during UAV operations.</li>
+                <li>Reduce the need for continuous human intervention.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SYSTEM ARCHITECTURE -->
+
+<section class="project-info-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p>IMPLEMENTATION</p>
+            <h2>System Architecture & Working</h2>
+            <span>Understanding how the framework operates</span>
+        </div>
+
+        <div class="project-info-card">
+
+            <h3>1. Sensor Data Collection</h3>
+
+            <p>
+                The system collects UAV telemetry data containing
+                sensor measurements and flight-related information.
+                This data is used to monitor the condition of each UAV.
+            </p>
+
+            <h3>2. Machine Learning-Based Fault Detection</h3>
+
+            <p>
+                An Extra-Trees machine learning classifier analyses
+                telemetry data and identifies sensor conditions such
+                as GPS, gyroscope, accelerometer, barometer and
+                compass faults.
+            </p>
+
+            <h3>3. Multi-Agent Coordination</h3>
+
+            <p>
+                A Raft-based SwarmBus coordinates communication
+                and leader election among UAV agents. It uses
+                UAV health information to support mission
+                coordination and waypoint redistribution.
+            </p>
+
+            <h3>4. Autonomous Safety Governance</h3>
+
+            <p>
+                A Control Barrier Function-based Quadratic
+                Programming (CBF-QP) mechanism checks safety
+                constraints and helps prevent unsafe UAV movements.
+            </p>
+
+            <h3>5. Agentic Decision-Making</h3>
+
+            <p>
+                A LangGraph-based workflow coordinates the
+                decision-making process, connecting fault
+                identification, agent coordination and safety
+                governance.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TECHNOLOGIES AND FEATURES -->
+
+<section class="project-info-section">
+
+    <div class="container">
+
+        <div class="project-info-card">
+
+            <h2>Technologies Used</h2>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Extra-Trees Classifier</span>
+                <span>LangGraph</span>
+                <span>ROS 2</span>
+                <span>PX4</span>
+                <span>Gazebo</span>
+                <span>CBF-QP</span>
+                <span>Raft Consensus</span>
+                <span>Hungarian Algorithm</span>
+            </div>
+
+        </div>
+
+        <div class="project-info-card">
+
+            <h2>Key Features</h2>
+
+            <ul>
+                <li>Machine learning-based UAV sensor fault identification.</li>
+                <li>Detection of six sensor conditions, including normal operation.</li>
+                <li>Multi-agent coordination through Raft-based SwarmBus.</li>
+                <li>Leader election and intelligent waypoint redistribution.</li>
+                <li>Safety constraint enforcement using CBF-QP.</li>
+                <li>Agentic decision-making using LangGraph.</li>
+                <li>Simulated UAV swarm mission management.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECT RESULTS -->
+
+<section class="project-info-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p>PERFORMANCE</p>
+            <h2>Project Results</h2>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <h2>96.70%</h2>
+                    <h4>Fault Detection Accuracy</h4>
+                    <p>Extra-Trees classifier performance</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <h2>12.40 ms</h2>
+                    <h4>Detection Latency</h4>
+                    <p>Measured fault detection processing latency</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-card">
+                    <h2>6</h2>
+                    <h4>Fault Classes</h4>
+                    <p>Five sensor fault types and normal operation</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MY CONTRIBUTION -->
+
+<section class="project-info-section">
+
+    <div class="container">
+
+        <div class="project-info-card">
+
+            <h2>My Contribution</h2>
+
+            <ul>
+                <li>Worked on the machine learning-based UAV sensor fault detection module.</li>
+                <li>Contributed to the multi-agent coordination and decision-making framework.</li>
+                <li>Worked with safety governance concepts for autonomous UAV operations.</li>
+                <li>Contributed to integrating the different modules into the overall simulated framework.</li>
+                <li>Participated in system testing and performance evaluation.</li>
+            </ul>
+
+        </div>
+
+        <div class="project-navigation">
+
+            <a href="index.html" class="custom-btn">
+                Back to Portfolio
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</body>
+
+</html>
