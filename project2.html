@@ -1,303 +1,290 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description"
+        content="Case study of AI-Powered Blind Assistance System using YOLOv8, OpenCV, and multilingual gTTS voice alerts by Neethu K.">
     <title>Blind Assistance System | Neethu K</title>
 
-    <!-- Bootstrap CSS -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 CSS -->
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
 
     <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    
-<!-- PROJECT HEADER -->
-
-<section class="project-detail-section">
-
-    <div class="container">
-
-        <a href="index.html" class="back-link">
-            ← Back to Portfolio
-        </a>
-
-        <div class="project-detail-heading">
-
-            <p class="project-label">FEATURED PROJECT</p>
-
-            <h1>
-                AI-Powered Blind Assistance System
-            </h1>
-
-            <p class="project-subtitle">
-                An affordable vision-based assistance system
-                that uses real-time object detection and
-                multilingual voice alerts to help visually
-                impaired users navigate their surroundings.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- TECHNOLOGY HIGHLIGHTS -->
-
-<section class="project-tech-highlight">
-
-    <div class="container">
-
-        <div class="tech-highlight-card">
-
-            <p>BUILT WITH</p>
-
-            <div class="project-tech">
-                <span>Python</span>
-                <span>YOLOv8</span>
-                <span>OpenCV</span>
-                <span>gTTS</span>
-                <span>Computer Vision</span>
-                <span>Object Detection</span>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- PROBLEM STATEMENT AND OBJECTIVES -->
-
-<section class="project-info-section">
-
-    <div class="container">
-
-        <div class="project-info-card">
-
-            <h2>Problem Statement</h2>
-
-            <p>
-                Visually impaired individuals may face difficulties
-                identifying nearby objects, people and obstacles
-                while moving through unfamiliar surroundings.
-                Traditional assistive tools may not always provide
-                real-time information about the environment.
-            </p>
-
-            <p>
-                This project aims to develop an affordable,
-                camera-based assistance system that detects
-                surrounding objects and provides audio feedback
-                to help users become more aware of their environment.
-            </p>
-
-        </div>
-
-        <div class="project-info-card">
-
-            <h2>Project Objectives</h2>
-
-            <ul>
-                <li>Detect nearby objects using a computer vision model.</li>
-                <li>Identify objects such as people, vehicles and doors.</li>
-                <li>Process camera input using OpenCV.</li>
-                <li>Provide voice alerts based on detected objects.</li>
-                <li>Support multiple languages for audio feedback.</li>
-                <li>Develop an affordable and easy-to-use assistance solution.</li>
-            </ul>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- SYSTEM ARCHITECTURE AND WORKING -->
-
-<section class="project-info-section">
-
-    <div class="container">
-
-        <div class="section-heading">
-            <p>IMPLEMENTATION</p>
-            <h2>System Architecture & Working</h2>
-            <span>How the assistance system works</span>
-        </div>
-
-        <div class="project-info-card">
-
-            <h3>1. Camera Input</h3>
-
-            <p>
-                The system captures real-time video frames
-                through a webcam. These frames provide visual
-                information about the user's surroundings.
-            </p>
-
-            <h3>2. Image Processing Using OpenCV</h3>
-
-            <p>
-                OpenCV is used to capture and process video
-                frames before passing them to the object
-                detection model.
-            </p>
-
-            <h3>3. Object Detection Using YOLOv8</h3>
-
-            <p>
-                The YOLOv8 model analyses the captured frames
-                and identifies objects such as people, vehicles,
-                doors and other obstacles. The model also
-                provides detection confidence information.
-            </p>
-
-            <h3>4. Distance and Direction Information</h3>
-
-            <p>
-                The system uses available visual information
-                to provide approximate distance and direction
-                cues for detected objects.
-            </p>
-
-            <h3>5. Multilingual Voice Alerts</h3>
-
-            <p>
-                The gTTS text-to-speech component converts
-                detection information into spoken alerts.
-                The system supports English, Hindi, Kannada,
-                Telugu and Tamil to make the assistance
-                more accessible.
-            </p>
-
-            <h3>6. User Interface and Alerts</h3>
-
-            <p>
-                The interface allows users to select a language
-                and control the system using start and stop
-                options. Audio alerts help communicate detected
-                objects and obstacles.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- TECHNOLOGIES AND KEY FEATURES -->
-
-<section class="project-info-section">
-
-    <div class="container">
-
-        <div class="project-info-card">
-
-            <h2>Technologies Used</h2>
-
-            <div class="project-tech">
-                <span>Python</span>
-                <span>YOLOv8</span>
-                <span>OpenCV</span>
-                <span>gTTS</span>
-                <span>Computer Vision</span>
-                <span>Object Detection</span>
-            </div>
-
-        </div>
-
-        <div class="project-info-card">
-
-            <h2>Key Features</h2>
-
-            <ul>
-                <li>Real-time object detection using YOLOv8.</li>
-                <li>Webcam-based visual input.</li>
-                <li>Identification of people, vehicles, doors and obstacles.</li>
-                <li>Object detection confidence information.</li>
-                <li>Approximate distance and direction cues.</li>
-                <li>Multilingual voice alerts in five languages.</li>
-                <li>Simple interface with start and stop controls.</li>
-                <li>Audio alerts for important detections.</li>
-            </ul>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- PROJECT OUTCOMES -->
-
-<section class="project-info-section">
-
-    <div class="container">
-
-        <div class="section-heading">
-            <p>PROJECT IMPACT</p>
-            <h2>Project Outcomes</h2>
-        </div>
-
-        <div class="project-info-card">
-
-            <ul>
-                <li>Developed a working prototype for camera-based object detection.</li>
-                <li>Integrated YOLOv8 with OpenCV for visual object identification.</li>
-                <li>Implemented multilingual audio feedback.</li>
-                <li>Designed a simple interface for controlling the assistance system.</li>
-                <li>Demonstrated how computer vision and speech technologies can support assistive applications.</li>
-            </ul>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- MY CONTRIBUTION -->
-
-<section class="project-info-section">
-
-    <div class="container">
-
-        <div class="project-info-card">
-
-            <h2>My Contribution</h2>
-
-            <ul>
-                <li>Worked on integrating YOLOv8 for real-time object detection.</li>
-                <li>Contributed to webcam-based image processing using OpenCV.</li>
-                <li>Worked on implementing multilingual voice alerts using gTTS.</li>
-                <li>Contributed to identifying objects and communicating detection information through audio.</li>
-                <li>Participated in developing the user interface and testing the system.</li>
-            </ul>
-
-        </div>
-
-        <div class="project-navigation">
-
-            <a href="index.html" class="custom-btn">
-                Back to Portfolio
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" aria-label="Primary navigation">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html#home">
+                <span class="brand-monogram" aria-hidden="true">NK</span>
+                <span>Neethu K</span>
             </a>
 
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#projects" aria-current="page">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn-primary-corp nav-resume-btn"
+                            href="assets/resume/Neethu_K_Resume.pdf"
+                            download>
+                            Resume
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
-
-    </div>
-
-</section>
+    </nav>
 
 
+    <!-- =====================================
+         PROJECT HEADER
+    ====================================== -->
+    <section class="project-detail-hero">
+        <div class="container">
+
+            <a href="index.html#projects" class="back-link">
+                ← Back to Projects
+            </a>
+
+            <div class="project-detail-heading">
+                <div class="project-meta-row">
+                    <span class="project-type-badge">Computer Vision &amp; Accessibility</span>
+                    <span class="project-date">Aug 2025 – Nov 2025</span>
+                </div>
+
+                <h1>AI-Powered Blind Assistance System</h1>
+
+                <p class="project-subtitle">
+                    An affordable vision-based assistance prototype using
+                    real-time object detection and multilingual voice alerts
+                    to help visually impaired users better understand and
+                    navigate their surroundings.
+                </p>
+
+                <div class="tag-list">
+                    <span class="tech-tag tech-tag-accent">Python</span>
+                    <span class="tech-tag">YOLOv8</span>
+                    <span class="tech-tag">OpenCV</span>
+                    <span class="tech-tag">gTTS</span>
+                    <span class="tech-tag">Computer Vision</span>
+                    <span class="tech-tag">Object Detection</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================
+         PROJECT CONTENT
+    ====================================== -->
+    <main class="project-detail-body">
+        <div class="container">
+
+            <!-- Supported Languages -->
+            <div class="detail-card">
+                <h2>Supported Voice Alert Languages</h2>
+                <p>
+                    To make spoken feedback accessible to a wider range of users,
+                    the gTTS speech module supports alerts in five languages:
+                </p>
+                <div class="tag-list">
+                    <span class="tech-tag tech-tag-accent">English</span>
+                    <span class="tech-tag tech-tag-accent">Hindi</span>
+                    <span class="tech-tag tech-tag-accent">Kannada</span>
+                    <span class="tech-tag tech-tag-accent">Telugu</span>
+                    <span class="tech-tag tech-tag-accent">Tamil</span>
+                </div>
+            </div>
+
+            <!-- Problem Statement -->
+            <div class="detail-card">
+                <h2>Problem Statement &amp; Objectives</h2>
+                <p>
+                    Visually impaired individuals can face challenges identifying
+                    nearby objects, people, and obstacles while moving through
+                    unfamiliar surroundings. Traditional assistive tools do not
+                    always provide real-time awareness of the environment.
+                </p>
+                <p>
+                    This project focuses on building an affordable, camera-based
+                    assistance prototype that detects surrounding objects and
+                    communicates clear audio cues with an accessibility-first
+                    user experience.
+                </p>
+                <ul>
+                    <li>Detect nearby objects such as people, vehicles, and doors using YOLOv8.</li>
+                    <li>Process live webcam video frames with OpenCV.</li>
+                    <li>Provide approximate distance and direction cues from visual input.</li>
+                    <li>Deliver multilingual voice alerts for detected objects.</li>
+                    <li>Keep the interface simple with accessible start and stop controls.</li>
+                </ul>
+            </div>
+
+            <!-- System Architecture -->
+            <div class="detail-card">
+                <h2>System Architecture &amp; Working</h2>
+
+                <div class="pipeline-step">
+                    <span class="step-number">1</span>
+                    <div>
+                        <h3>Webcam Input</h3>
+                        <p>
+                            Captures real-time video frames through a standard
+                            webcam to observe the user's immediate surroundings.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pipeline-step">
+                    <span class="step-number">2</span>
+                    <div>
+                        <h3>Frame Processing with OpenCV</h3>
+                        <p>
+                            OpenCV captures and prepares each incoming frame
+                            before passing it to the object detection model.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pipeline-step">
+                    <span class="step-number">3</span>
+                    <div>
+                        <h3>Object Detection with YOLOv8</h3>
+                        <p>
+                            Identifies objects such as people, vehicles, doors,
+                            and other obstacles along with detection confidence
+                            scores.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pipeline-step">
+                    <span class="step-number">4</span>
+                    <div>
+                        <h3>Approximate Distance &amp; Direction Cues</h3>
+                        <p>
+                            Uses available visual frame information to estimate
+                            approximate distance and direction relative to the user.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pipeline-step">
+                    <span class="step-number">5</span>
+                    <div>
+                        <h3>Multilingual Voice Alerts (gTTS)</h3>
+                        <p>
+                            Converts detection messages into spoken audio alerts
+                            in English, Hindi, Kannada, Telugu, or Tamil based on
+                            the selected language.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pipeline-step">
+                    <span class="step-number">6</span>
+                    <div>
+                        <h3>Simple User Interface</h3>
+                        <p>
+                            Lets users select their preferred language and start
+                            or stop detection easily for low-friction operation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Features, Outcomes & Contribution -->
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="detail-card h-100 mb-0">
+                        <h2>Key Features &amp; Outcomes</h2>
+                        <ul>
+                            <li>Working prototype integrating YOLOv8 with OpenCV for webcam-based detection.</li>
+                            <li>Identifies people, vehicles, doors, and nearby obstacles with confidence scores.</li>
+                            <li>Provides approximate distance and direction cues.</li>
+                            <li>Supports spoken audio feedback in five languages via gTTS.</li>
+                            <li>Clean start/stop interface demonstrating accessible computer vision design.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="detail-card h-100 mb-0">
+                        <h2>My Contribution</h2>
+                        <ul>
+                            <li>Integrated YOLOv8 for real-time object detection.</li>
+                            <li>Implemented webcam frame processing using OpenCV.</li>
+                            <li>Built multilingual text-to-speech voice alerts with gTTS.</li>
+                            <li>Worked on translating detected objects into clear audio feedback.</li>
+                            <li>Participated in interface development and end-to-end prototype testing.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Navigation (not a site footer) -->
+            <div class="project-nav-bar">
+                <a href="project1.html" class="btn-outline-corp">
+                    ← Previous: UAV Fault Detection
+                </a>
+                <a href="index.html#projects" class="btn-primary-corp">
+                    Back to Portfolio
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- Bootstrap JS Bundle (properly placed at end of body) -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
 
 </body>
 
